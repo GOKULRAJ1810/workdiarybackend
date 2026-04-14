@@ -1,0 +1,9 @@
+/Users/gokulraj/Downloads/workdiary/backend/src/main/java/com/workdiary/service/GeminiService.java
+/Users/gokulraj/Downloads/workdiary/backend/src/main/java/com/workdiary/WorkDiaryApplication.java
+/Users/gokulraj/Downloads/workdiary/backend/src/main/java/com/workdiary/dto/WorkLogDto.java
+/Users/gokulraj/Downloads/workdiary/backend/src/main/java/com/workdiary/controller/WorkLogController.java
+/Users/gokulraj/Downloads/workdiary/backend/src/main/java/com/workdiary/repository/WorkLogRepository.java
+/Users/gokulraj/Downloads/workdiary/backend/src/main/java/com/workdiary/model/WorkLog.java
+/Users/gokulraj/Downloads/workdiary/backend/src/main/java/com/workdiary/service/WorkLogService.java
+/Users/gokulraj/Downloads/workdiary/backend/src/main/java/com/workdiary/service/ExportService.java
+/Users/gokulraj/Downloads/workdiary/backend/src/main/java/com/workdiary/scheduler/WeeklySummaryScheduler.java
